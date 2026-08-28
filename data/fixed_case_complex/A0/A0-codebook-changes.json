@@ -1,0 +1,87 @@
+{
+  "schema_version": "2.1-demo",
+  "batch": "A0",
+  "changes": [
+    {
+      "type": "new_concept",
+      "concept": "C20",
+      "category": "B6",
+      "name": "隐私披露策略",
+      "reason": "A0-U005 明确呈现向 AI 提供健康信息时的遮蔽、泛化和边界控制。",
+      "status": "accepted_for_demo",
+      "affected_rows": [
+        "A0-R013",
+        "A0-R014"
+      ]
+    },
+    {
+      "type": "new_concept",
+      "concept": "C28",
+      "category": "B6",
+      "name": "主动追问细化健康信息",
+      "reason": "A0-U006 呈现用户通过追问严重性阈值和补充症状上下文来获取更具体建议。",
+      "status": "researcher_modified",
+      "affected_rows": [
+        "A0-R016",
+        "A0-R018"
+      ]
+    },
+    {
+      "type": "merge_candidate",
+      "keep": "C4",
+      "merge": [
+        "C17",
+        "C18"
+      ],
+      "reason": "来源核验、风险强度核验和跨渠道一致性高度相邻；demo 中保留候选，供研究者判断是否合并或维持细分。",
+      "status": "candidate",
+      "affected_rows": [
+        "A0-R006",
+        "A0-R007",
+        "A0-R008"
+      ]
+    },
+    {
+      "type": "label_structure_review",
+      "object": "C9",
+      "label": "识别AI不主动提供用药建议",
+      "reason": "A0-R023 的证据显示 AI 实际提出非处方药建议，候选标签与证据方向冲突，需拒绝或改写。",
+      "status": "researcher_rejected",
+      "affected_rows": [
+        "A0-R023"
+      ]
+    },
+    {
+      "type": "singleton_review",
+      "object": "C33",
+      "label": "AI作为专业辅助解读健康报告",
+      "reason": "A0-R021 将 AI 定位为提醒不要硬扛的辅助工具，是否并入更宽的工具定位需研究者判断。",
+      "status": "candidate",
+      "affected_rows": [
+        "A0-R021"
+      ]
+    },
+    {
+      "type": "split_candidate",
+      "object": "C20",
+      "label": "隐私披露策略",
+      "reason": "A0-U005 同时包含遮蔽身份信息和模糊化提问，可考虑拆分为“身份遮蔽”和“问题泛化”两个属性。",
+      "status": "candidate",
+      "affected_rows": [
+        "A0-R013",
+        "A0-R014",
+        "A0-R015"
+      ]
+    },
+    {
+      "type": "audit_pending_review",
+      "object": "A0-F005",
+      "label": "条件性接受低风险生活建议",
+      "reason": "审计提示该标签必须限定在低风险生活建议，不能外推为采纳所有 AI 健康建议。",
+      "status": "candidate",
+      "affected_rows": [
+        "A0-R005"
+      ]
+    }
+  ]
+}

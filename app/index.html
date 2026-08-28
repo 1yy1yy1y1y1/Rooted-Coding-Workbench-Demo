@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AI 辅助扎根编码工作台 Demo</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div id="app" class="app-shell">
+      <aside class="sidebar">
+        <button class="brand brand-home" data-brand-home type="button" aria-label="返回主页">
+          <div class="brand-mark">GT</div>
+          <div>
+            <div class="brand-title">扎根编码工作台</div>
+            <div class="brand-subtitle">AI workflow demo</div>
+          </div>
+        </button>
+        <nav id="nav" class="nav-list" aria-label="流程导航"></nav>
+        <button class="sidebar-note manual-entry" data-open-manual type="button">
+          <strong>操作手册</strong>
+          <span>查看 Demo 流程介绍与逐步操作说明。</span>
+        </button>
+      </aside>
+
+      <main class="main">
+        <header class="topbar">
+          <div>
+            <p class="eyebrow">生成式 AI 健康信息采纳访谈研究</p>
+            <h1 id="page-title">项目总览</h1>
+          </div>
+          <div class="topbar-actions">
+            <button id="reset-demo" class="ghost-btn" type="button">重置 Demo</button>
+            <button id="import-sample" class="primary-btn" type="button">使用 A0 固定案例</button>
+          </div>
+        </header>
+
+        <section id="content" class="content"></section>
+      </main>
+    </div>
+    <script src="./app.js"></script>
+  </body>
+</html>
+

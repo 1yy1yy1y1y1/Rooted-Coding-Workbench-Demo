@@ -1,0 +1,722 @@
+{
+  "version": "v2",
+  "research_question": "生成式 AI 用户如何搜寻、评价、核验、采纳、拒绝或转化健康信息，并由此形成何种健康行动。",
+  "changes": [
+    {
+      "version": "v2",
+      "type": "merge",
+      "keep": "C8",
+      "merge": [
+        "C30",
+        "C31"
+      ],
+      "new_name": "担忧AI可靠性",
+      "property": "可靠性类型（幻觉/执行无效/不稳定）",
+      "status": "researcher_confirmed"
+    },
+    {
+      "version": "v2",
+      "type": "merge",
+      "keep": "C24",
+      "merge": [
+        "C26"
+      ],
+      "new_name": "依据语言风格评价与偏好",
+      "property": "风格取向（专业严谨/通俗易懂）",
+      "status": "researcher_confirmed"
+    },
+    {
+      "version": "v2",
+      "type": "split",
+      "source": "C27",
+      "keep": "C27 依据AI推荐购药",
+      "split_out": "C34 因耐受更换药品",
+      "status": "researcher_confirmed"
+    },
+    {
+      "version": "v2",
+      "type": "keep_separate",
+      "codes": [
+        "C5",
+        "C6",
+        "C22",
+        "C24",
+        "C25"
+      ],
+      "reason": "保留表面可信与实质可信的区分",
+      "status": "researcher_confirmed"
+    }
+  ],
+  "categories": {
+    "B1": {
+      "name": "工具接触与使用",
+      "definition": "受访者接触、选择、开始或持续使用生成式 AI 获取健康信息的情境、动机与定位",
+      "inclusion": "查询触发情境、工具选择依据、使用范围、采用意向",
+      "exclusion": "对信息本身质量与可信度的判断、信息接受与拒绝、已完成的健康行动",
+      "dimension": "工具接触与使用"
+    },
+    "B2": {
+      "name": "信息评价与核验",
+      "definition": "受访者如何判断 AI 健康信息的质量、可信度、风险与适配性，以及如何核验",
+      "inclusion": "可信度线索、风险识别、核验策略与强度、AI 局限评价",
+      "exclusion": "是否接受或拒绝具体信息、已完成的健康行动",
+      "dimension": "信息评价与核验"
+    },
+    "B3": {
+      "name": "信息接受与拒绝",
+      "definition": "受访者相信、接受、保留、部分接受、暂缓或拒绝具体 AI 健康信息",
+      "inclusion": "条件性接受、权衡采纳、拒绝、暂缓",
+      "exclusion": "核验行为本身、健康行动意向、已完成的健康行动",
+      "dimension": "信息接受与拒绝"
+    },
+    "B4": {
+      "name": "健康行动意向",
+      "definition": "打算、可能或愿意改变就医、用药、检查等行为的意向",
+      "inclusion": "咨询医生、转诊、检查等意向",
+      "exclusion": "已完成的健康行动",
+      "dimension": "健康行动意向"
+    },
+    "B5": {
+      "name": "已完成健康行动",
+      "definition": "已经实施的购药、用药、就医、检查或其他健康行为",
+      "inclusion": "已购药、已就医、已就诊、已执行缓解措施",
+      "exclusion": "行动意向、行动后的效果反馈",
+      "dimension": "已完成健康行动"
+    },
+    "B6": {
+      "name": "情境与边界条件",
+      "definition": "代理查询、隐私披露、使用边界、交互主动性等影响上述过程的条件",
+      "inclusion": "本人/代理查询、隐私披露策略、风险边界、交互主动权",
+      "exclusion": "直接的核验、接受、行动等过程状态",
+      "dimension": "情境与边界条件"
+    }
+  },
+  "concepts": {
+    "C1": {
+      "name": "因健康信息不确定而转向AI查询",
+      "category": "B1",
+      "definition": "因短视频等来源的健康信息真假或归属不明而转向 AI 进一步了解",
+      "properties": [
+        "触发源",
+        "查询内容"
+      ],
+      "positive_examples": [
+        "A1"
+      ],
+      "status": "active",
+      "negative_examples": [],
+      "inclusion": "因短视频等来源的健康信息真假或归属不明而转向 AI 进一步了解",
+      "exclusion": "不得超出定义、过程状态和逐行证据；具体边界待研究者在持续比较中补充。"
+    },
+    "C2": {
+      "name": "偏好AI低门槛便利咨询",
+      "category": "B1",
+      "definition": "因 AI 便捷、免于线下人际互动而选择用它咨询",
+      "properties": [
+        "动机：社交回避/便利"
+      ],
+      "positive_examples": [
+        "A1"
+      ],
+      "status": "active",
+      "negative_examples": [],
+      "inclusion": "因 AI 便捷、免于线下人际互动而选择用它咨询",
+      "exclusion": "不得超出定义、过程状态和逐行证据；具体边界待研究者在持续比较中补充。"
+    },
+    "C3": {
+      "name": "将AI查询限于症状表现",
+      "category": "B1",
+      "definition": "只用 AI 查询症状表现，不查询治疗方式",
+      "properties": [
+        "查询范围"
+      ],
+      "positive_examples": [
+        "A1"
+      ],
+      "status": "active",
+      "negative_examples": [],
+      "inclusion": "只用 AI 查询症状表现，不查询治疗方式",
+      "exclusion": "不得超出定义、过程状态和逐行证据；具体边界待研究者在持续比较中补充。"
+    },
+    "C14": {
+      "name": "因平台背景与使用习惯选择AI工具",
+      "category": "B1",
+      "definition": "因平台品牌、语料优势、免费或使用习惯而选择某一 AI 工具",
+      "properties": [
+        "平台背景",
+        "使用习惯"
+      ],
+      "positive_examples": [
+        "A2",
+        "A3"
+      ],
+      "status": "active",
+      "negative_examples": [],
+      "inclusion": "因平台品牌、语料优势、免费或使用习惯而选择某一 AI 工具",
+      "exclusion": "不得超出定义、过程状态和逐行证据；具体边界待研究者在持续比较中补充。"
+    },
+    "C23": {
+      "name": "愿意采用专业性更强的医学AI",
+      "category": "B1",
+      "definition": "对具备医学背景或专业知识库的 AI 表达使用/采纳意向",
+      "properties": [
+        "专业性"
+      ],
+      "positive_examples": [
+        "A2"
+      ],
+      "status": "active",
+      "negative_examples": [],
+      "inclusion": "对具备医学背景或专业知识库的 AI 表达使用/采纳意向",
+      "exclusion": "不得超出定义、过程状态和逐行证据；具体边界待研究者在持续比较中补充。"
+    },
+    "C33": {
+      "name": "AI作为专业辅助解读健康报告",
+      "category": "B1",
+      "definition": "将 AI 定位为辅助医生、解读报告与用药说明的工具",
+      "properties": [
+        "辅助定位"
+      ],
+      "positive_examples": [
+        "A3"
+      ],
+      "status": "active",
+      "negative_examples": [],
+      "inclusion": "将 AI 定位为辅助医生、解读报告与用药说明的工具",
+      "exclusion": "不得超出定义、过程状态和逐行证据；具体边界待研究者在持续比较中补充。"
+    },
+    "C4": {
+      "name": "对AI结果进行来源核验",
+      "category": "B2",
+      "definition": "对 AI 结论持求证态度，通过追溯来源、查有效性、多源比对进行核验",
+      "properties": [
+        "核验方式",
+        "核验触发"
+      ],
+      "positive_examples": [
+        "A1",
+        "A3"
+      ],
+      "status": "active",
+      "negative_examples": [],
+      "inclusion": "对 AI 结论持求证态度，通过追溯来源、查有效性、多源比对进行核验",
+      "exclusion": "不得超出定义、过程状态和逐行证据；具体边界待研究者在持续比较中补充。"
+    },
+    "C5": {
+      "name": "依据症状贴合与来源证实判断可信",
+      "category": "B2",
+      "definition": "以信息与自身情况贴合、来源经证实为依据判断 AI 可靠",
+      "properties": [
+        "信任线索"
+      ],
+      "positive_examples": [
+        "A1"
+      ],
+      "status": "active",
+      "negative_examples": [],
+      "inclusion": "以信息与自身情况贴合、来源经证实为依据判断 AI 可靠",
+      "exclusion": "不得超出定义、过程状态和逐行证据；具体边界待研究者在持续比较中补充。"
+    },
+    "C6": {
+      "name": "依据专业措辞判断表面可信",
+      "category": "B2",
+      "definition": "因 AI 讲机理、用专业术语而认为其看似可信",
+      "properties": [
+        "表面可信"
+      ],
+      "positive_examples": [
+        "A1",
+        "A3"
+      ],
+      "status": "active",
+      "negative_examples": [],
+      "inclusion": "因 AI 讲机理、用专业术语而认为其看似可信",
+      "exclusion": "不得超出定义、过程状态和逐行证据；具体边界待研究者在持续比较中补充。"
+    },
+    "C7": {
+      "name": "识别健康信息渠道风险",
+      "category": "B2",
+      "definition": "识别健康信息渠道的商业营销或跨渠道不一致",
+      "properties": [
+        "风险类型"
+      ],
+      "positive_examples": [
+        "A1"
+      ],
+      "status": "active",
+      "negative_examples": [],
+      "inclusion": "识别健康信息渠道的商业营销或跨渠道不一致",
+      "exclusion": "不得超出定义、过程状态和逐行证据；具体边界待研究者在持续比较中补充。"
+    },
+    "C8": {
+      "name": "担忧AI可靠性",
+      "category": "B2",
+      "definition": "担忧 AI 健康信息的可靠性（幻觉、执行无效、回答不稳定）",
+      "properties": [
+        "可靠性类型"
+      ],
+      "positive_examples": [
+        "A1",
+        "A3"
+      ],
+      "status": "active",
+      "negative_examples": [],
+      "inclusion": "担忧 AI 健康信息的可靠性（幻觉、执行无效、回答不稳定）",
+      "exclusion": "不得超出定义、过程状态和逐行证据；具体边界待研究者在持续比较中补充。"
+    },
+    "C9": {
+      "name": "识别AI不主动提供用药建议",
+      "category": "B2",
+      "definition": "注意到 AI 不主动提供用药方法",
+      "properties": [],
+      "positive_examples": [
+        "A1"
+      ],
+      "status": "active",
+      "negative_examples": [],
+      "inclusion": "注意到 AI 不主动提供用药方法",
+      "exclusion": "不得超出定义、过程状态和逐行证据；具体边界待研究者在持续比较中补充。"
+    },
+    "C17": {
+      "name": "按风险高低决定核验强度",
+      "category": "B2",
+      "definition": "依据健康信息风险程度、问题严重性与时间宽裕度决定核验多寡",
+      "properties": [
+        "风险程度",
+        "时间宽裕度"
+      ],
+      "positive_examples": [
+        "A2",
+        "A3"
+      ],
+      "status": "active",
+      "negative_examples": [],
+      "inclusion": "依据健康信息风险程度、问题严重性与时间宽裕度决定核验多寡",
+      "exclusion": "不得超出定义、过程状态和逐行证据；具体边界待研究者在持续比较中补充。"
+    },
+    "C18": {
+      "name": "依据跨渠道一致性决定采纳",
+      "category": "B2",
+      "definition": "以 AI 信息与其他渠道是否一致作为采纳或暂缓的依据",
+      "properties": [
+        "一致性"
+      ],
+      "positive_examples": [
+        "A2"
+      ],
+      "status": "active",
+      "negative_examples": [],
+      "inclusion": "以 AI 信息与其他渠道是否一致作为采纳或暂缓的依据",
+      "exclusion": "不得超出定义、过程状态和逐行证据；具体边界待研究者在持续比较中补充。"
+    },
+    "C21": {
+      "name": "依据AI与专业意见一致修正认知",
+      "category": "B2",
+      "definition": "AI 与医生或自身知识一致时更正认知并建立信任，不一致则不信任",
+      "properties": [],
+      "positive_examples": [
+        "A2",
+        "A3"
+      ],
+      "status": "active",
+      "negative_examples": [],
+      "inclusion": "AI 与医生或自身知识一致时更正认知并建立信任，不一致则不信任",
+      "exclusion": "不得超出定义、过程状态和逐行证据；具体边界待研究者在持续比较中补充。"
+    },
+    "C22": {
+      "name": "认为AI信息较营销渠道更客观",
+      "category": "B2",
+      "definition": "认为 AI 信息比营销网站、论坛更客观、少营销",
+      "properties": [],
+      "positive_examples": [
+        "A2"
+      ],
+      "status": "active",
+      "negative_examples": [],
+      "inclusion": "认为 AI 信息比营销网站、论坛更客观、少营销",
+      "exclusion": "不得超出定义、过程状态和逐行证据；具体边界待研究者在持续比较中补充。"
+    },
+    "C24": {
+      "name": "依据语言风格评价与偏好",
+      "category": "B2",
+      "definition": "依据 AI 语言风格判断其可信或表达偏好",
+      "properties": [
+        "风格取向"
+      ],
+      "positive_examples": [
+        "A2",
+        "A3"
+      ],
+      "status": "active",
+      "negative_examples": [],
+      "inclusion": "依据 AI 语言风格判断其可信或表达偏好",
+      "exclusion": "不得超出定义、过程状态和逐行证据；具体边界待研究者在持续比较中补充。"
+    },
+    "C25": {
+      "name": "认为AI回答较搜索引擎更精准",
+      "category": "B2",
+      "definition": "认为 AI 比搜索引擎更能精准回答所问",
+      "properties": [],
+      "positive_examples": [
+        "A3"
+      ],
+      "status": "active",
+      "negative_examples": [],
+      "inclusion": "认为 AI 比搜索引擎更能精准回答所问",
+      "exclusion": "不得超出定义、过程状态和逐行证据；具体边界待研究者在持续比较中补充。"
+    },
+    "C32": {
+      "name": "AI受上下文影响而带偏",
+      "category": "B2",
+      "definition": "认为 AI 随上下文增长被带偏、掺杂前文内容",
+      "properties": [],
+      "positive_examples": [
+        "A3"
+      ],
+      "status": "active",
+      "negative_examples": [],
+      "inclusion": "认为 AI 随上下文增长被带偏、掺杂前文内容",
+      "exclusion": "不得超出定义、过程状态和逐行证据；具体边界待研究者在持续比较中补充。"
+    },
+    "C10": {
+      "name": "条件性接受低风险生活建议",
+      "category": "B3",
+      "definition": "对不涉及敏感内容的生活/防治建议大多采纳",
+      "properties": [
+        "风险条件"
+      ],
+      "positive_examples": [
+        "A1",
+        "A2"
+      ],
+      "status": "active",
+      "negative_examples": [],
+      "inclusion": "对不涉及敏感内容的生活/防治建议大多采纳",
+      "exclusion": "不得超出定义、过程状态和逐行证据；具体边界待研究者在持续比较中补充。"
+    },
+    "C11": {
+      "name": "按需求与执行成本权衡采纳",
+      "category": "B3",
+      "definition": "依据需求轻重缓急与执行难易决定是否采纳",
+      "properties": [
+        "需求程度",
+        "执行成本"
+      ],
+      "positive_examples": [
+        "A1"
+      ],
+      "status": "active",
+      "negative_examples": [],
+      "inclusion": "依据需求轻重缓急与执行难易决定是否采纳",
+      "exclusion": "不得超出定义、过程状态和逐行证据；具体边界待研究者在持续比较中补充。"
+    },
+    "C19": {
+      "name": "拒绝陌生或严重症状的AI信息",
+      "category": "B3",
+      "definition": "对陌生、描述不准或骇人听闻的 AI 信息不予采纳并转向医院",
+      "properties": [],
+      "positive_examples": [
+        "A2"
+      ],
+      "status": "active",
+      "negative_examples": [],
+      "inclusion": "对陌生、描述不准或骇人听闻的 AI 信息不予采纳并转向医院",
+      "exclusion": "不得超出定义、过程状态和逐行证据；具体边界待研究者在持续比较中补充。"
+    },
+    "C12": {
+      "name": "用药决策前咨询医生",
+      "category": "B4",
+      "definition": "确定用药前打算咨询医生",
+      "properties": [],
+      "positive_examples": [
+        "A1"
+      ],
+      "status": "active",
+      "negative_examples": [],
+      "inclusion": "确定用药前打算咨询医生",
+      "exclusion": "不得超出定义、过程状态和逐行证据；具体边界待研究者在持续比较中补充。"
+    },
+    "C13": {
+      "name": "症状相符后转向医院就诊",
+      "category": "B5",
+      "definition": "AI 症状判断相符后实际前往医院就诊",
+      "properties": [],
+      "positive_examples": [
+        "A1"
+      ],
+      "status": "active",
+      "negative_examples": [],
+      "inclusion": "AI 症状判断相符后实际前往医院就诊",
+      "exclusion": "不得超出定义、过程状态和逐行证据；具体边界待研究者在持续比较中补充。"
+    },
+    "C27": {
+      "name": "依据AI推荐购药",
+      "category": "B5",
+      "definition": "依据 AI 推荐直接购买药品",
+      "properties": [
+        "购药方式"
+      ],
+      "positive_examples": [
+        "A3"
+      ],
+      "status": "active",
+      "negative_examples": [],
+      "inclusion": "依据 AI 推荐直接购买药品",
+      "exclusion": "不得超出定义、过程状态和逐行证据；具体边界待研究者在持续比较中补充。"
+    },
+    "C34": {
+      "name": "因耐受更换药品",
+      "category": "B5",
+      "definition": "因旧药耐受无效而更换药品",
+      "properties": [],
+      "positive_examples": [
+        "A3"
+      ],
+      "status": "active",
+      "negative_examples": [],
+      "inclusion": "因旧药耐受无效而更换药品",
+      "exclusion": "不得超出定义、过程状态和逐行证据；具体边界待研究者在持续比较中补充。"
+    },
+    "C15": {
+      "name": "代理查询亲友健康信息",
+      "category": "B6",
+      "definition": "为对象、家人等亲友代查健康信息",
+      "properties": [
+        "代理对象"
+      ],
+      "positive_examples": [
+        "A2",
+        "A3"
+      ],
+      "status": "active",
+      "negative_examples": [],
+      "inclusion": "为对象、家人等亲友代查健康信息",
+      "exclusion": "不得超出定义、过程状态和逐行证据；具体边界待研究者在持续比较中补充。"
+    },
+    "C16": {
+      "name": "严重或明确问题绕过AI就医",
+      "category": "B6",
+      "definition": "自身明确小病或严重疾病时直接就医，不用 AI",
+      "properties": [
+        "严重程度"
+      ],
+      "positive_examples": [
+        "A2",
+        "A3"
+      ],
+      "status": "active",
+      "negative_examples": [],
+      "inclusion": "自身明确小病或严重疾病时直接就医，不用 AI",
+      "exclusion": "不得超出定义、过程状态和逐行证据；具体边界待研究者在持续比较中补充。"
+    },
+    "C20": {
+      "name": "隐私披露策略",
+      "category": "B6",
+      "definition": "对向 AI 披露健康隐私的态度与做法（回避到不敏感）",
+      "properties": [
+        "披露程度"
+      ],
+      "positive_examples": [
+        "A2",
+        "A3"
+      ],
+      "status": "active",
+      "negative_examples": [],
+      "inclusion": "对向 AI 披露健康隐私的态度与做法（回避到不敏感）",
+      "exclusion": "不得超出定义、过程状态和逐行证据；具体边界待研究者在持续比较中补充。"
+    },
+    "C28": {
+      "name": "主动追问细化健康信息",
+      "category": "B6",
+      "definition": "主动追问 AI 以细化健康信息",
+      "properties": [
+        "互动主动权"
+      ],
+      "positive_examples": [
+        "A3"
+      ],
+      "status": "active",
+      "negative_examples": [],
+      "inclusion": "主动追问 AI 以细化健康信息",
+      "exclusion": "不得超出定义、过程状态和逐行证据；具体边界待研究者在持续比较中补充。"
+    },
+    "C29": {
+      "name": "期待AI主导收集健康信息",
+      "category": "B6",
+      "definition": "期待 AI 主导并主动收集更多健康信息",
+      "properties": [
+        "互动主动权"
+      ],
+      "positive_examples": [
+        "A3"
+      ],
+      "status": "active",
+      "negative_examples": [],
+      "inclusion": "期待 AI 主导并主动收集更多健康信息",
+      "exclusion": "不得超出定义、过程状态和逐行证据；具体边界待研究者在持续比较中补充。"
+    },
+    "C26": {
+      "name": "偏好通俗易懂的健康解释",
+      "category": "B2",
+      "definition": "偏好 AI 用通俗易懂的话解释健康问题",
+      "properties": [],
+      "status": "merged",
+      "merged_into": "C24"
+    },
+    "C30": {
+      "name": "担忧AI建议执行无效",
+      "category": "B2",
+      "definition": "担忧 AI 建议看似合理但执行后无效或加重",
+      "properties": [],
+      "status": "merged",
+      "merged_into": "C8"
+    },
+    "C31": {
+      "name": "担忧AI回答不稳定",
+      "category": "B2",
+      "definition": "担忧 AI 回答不稳定、可能被诱导改变结果",
+      "properties": [],
+      "status": "merged",
+      "merged_into": "C8"
+    }
+  },
+  "schema_notes": [
+    {
+      "generated_at": "2026-08-25T15:29:15.476258+00:00",
+      "script": "work/scripts/normalize_codebook_schema.py",
+      "note": "仅补齐动态码本审计字段；不新增概念、不改编号、不改变既有定义。待研究者后续细化 inclusion/exclusion 与负例。",
+      "changes": [
+        "B1: add dimension",
+        "B2: add dimension",
+        "B3: add dimension",
+        "B4: add dimension",
+        "B5: add dimension",
+        "B6: add dimension",
+        "C1: add status=active",
+        "C1: add negative_examples=[]",
+        "C1: add inclusion from definition",
+        "C1: add conservative exclusion",
+        "C2: add status=active",
+        "C2: add negative_examples=[]",
+        "C2: add inclusion from definition",
+        "C2: add conservative exclusion",
+        "C3: add status=active",
+        "C3: add negative_examples=[]",
+        "C3: add inclusion from definition",
+        "C3: add conservative exclusion",
+        "C14: add status=active",
+        "C14: add negative_examples=[]",
+        "C14: add inclusion from definition",
+        "C14: add conservative exclusion",
+        "C23: add status=active",
+        "C23: add negative_examples=[]",
+        "C23: add inclusion from definition",
+        "C23: add conservative exclusion",
+        "C33: add status=active",
+        "C33: add negative_examples=[]",
+        "C33: add inclusion from definition",
+        "C33: add conservative exclusion",
+        "C4: add status=active",
+        "C4: add negative_examples=[]",
+        "C4: add inclusion from definition",
+        "C4: add conservative exclusion",
+        "C5: add status=active",
+        "C5: add negative_examples=[]",
+        "C5: add inclusion from definition",
+        "C5: add conservative exclusion",
+        "C6: add status=active",
+        "C6: add negative_examples=[]",
+        "C6: add inclusion from definition",
+        "C6: add conservative exclusion",
+        "C7: add status=active",
+        "C7: add negative_examples=[]",
+        "C7: add inclusion from definition",
+        "C7: add conservative exclusion",
+        "C8: add status=active",
+        "C8: add negative_examples=[]",
+        "C8: add inclusion from definition",
+        "C8: add conservative exclusion",
+        "C9: add status=active",
+        "C9: add negative_examples=[]",
+        "C9: add inclusion from definition",
+        "C9: add conservative exclusion",
+        "C17: add status=active",
+        "C17: add negative_examples=[]",
+        "C17: add inclusion from definition",
+        "C17: add conservative exclusion",
+        "C18: add status=active",
+        "C18: add negative_examples=[]",
+        "C18: add inclusion from definition",
+        "C18: add conservative exclusion",
+        "C21: add status=active",
+        "C21: add negative_examples=[]",
+        "C21: add inclusion from definition",
+        "C21: add conservative exclusion",
+        "C22: add status=active",
+        "C22: add negative_examples=[]",
+        "C22: add inclusion from definition",
+        "C22: add conservative exclusion",
+        "C24: add status=active",
+        "C24: add negative_examples=[]",
+        "C24: add inclusion from definition",
+        "C24: add conservative exclusion",
+        "C25: add status=active",
+        "C25: add negative_examples=[]",
+        "C25: add inclusion from definition",
+        "C25: add conservative exclusion",
+        "C32: add status=active",
+        "C32: add negative_examples=[]",
+        "C32: add inclusion from definition",
+        "C32: add conservative exclusion",
+        "C10: add status=active",
+        "C10: add negative_examples=[]",
+        "C10: add inclusion from definition",
+        "C10: add conservative exclusion",
+        "C11: add status=active",
+        "C11: add negative_examples=[]",
+        "C11: add inclusion from definition",
+        "C11: add conservative exclusion",
+        "C19: add status=active",
+        "C19: add negative_examples=[]",
+        "C19: add inclusion from definition",
+        "C19: add conservative exclusion",
+        "C12: add status=active",
+        "C12: add negative_examples=[]",
+        "C12: add inclusion from definition",
+        "C12: add conservative exclusion",
+        "C13: add status=active",
+        "C13: add negative_examples=[]",
+        "C13: add inclusion from definition",
+        "C13: add conservative exclusion",
+        "C27: add status=active",
+        "C27: add negative_examples=[]",
+        "C27: add inclusion from definition",
+        "C27: add conservative exclusion",
+        "C34: add status=active",
+        "C34: add negative_examples=[]",
+        "C34: add inclusion from definition",
+        "C34: add conservative exclusion",
+        "C15: add status=active",
+        "C15: add negative_examples=[]",
+        "C15: add inclusion from definition",
+        "C15: add conservative exclusion",
+        "C16: add status=active",
+        "C16: add negative_examples=[]",
+        "C16: add inclusion from definition",
+        "C16: add conservative exclusion",
+        "C20: add status=active",
+        "C20: add negative_examples=[]",
+        "C20: add inclusion from definition",
+        "C20: add conservative exclusion",
+        "C28: add status=active",
+        "C28: add negative_examples=[]",
+        "C28: add inclusion from definition",
+        "C28: add conservative exclusion",
+        "C29: add status=active",
+        "C29: add negative_examples=[]",
+        "C29: add inclusion from definition",
+        "C29: add conservative exclusion"
+      ]
+    }
+  ]
+}

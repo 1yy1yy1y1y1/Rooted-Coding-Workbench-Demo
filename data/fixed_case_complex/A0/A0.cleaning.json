@@ -1,0 +1,286 @@
+{
+  "schema_version": "2.1-demo",
+  "source_id": "A0",
+  "source_file": "demo_pipeline/data/fixed_case_complex/A0/A0.raw-transcript.md",
+  "cleaning_level": "轻度清理",
+  "speaker_notes": {
+    "interviewer": "访谈者",
+    "respondent": "受访者",
+    "handling": "保留研究相关访谈问题作为 interview_context；正式证据只来自 respondent_answer。"
+  },
+  "qa_units": [
+    {
+      "unit_id": "A0-U001",
+      "status": "locked",
+      "coding_eligible": true,
+      "interview_context": {
+        "speaker": "interviewer",
+        "raw_text": "你一般会在什么情况下用 AI 查询健康相关信息？",
+        "draft_cleaned_text": "你一般会在什么情况下用 AI 查询健康相关信息？",
+        "cleaned_text": "你一般会在什么情况下用 AI 查询健康相关信息？",
+        "source_paragraph": 3,
+        "timestamp": "00:10"
+      },
+      "respondent_answer": {
+        "speaker": "respondent",
+        "raw_text": "嗯，就是有时候刷到短视频说什么症状可能是什么病嘛，我我就会有点不确定，然后可能会去问一下 AI，想先知道大概方向。不是说马上相信它，就是先看看。",
+        "draft_cleaned_text": "有时候刷到短视频说某些症状可能是什么病，我会有点不确定，然后可能会去问一下 AI，想先知道大概方向。不是马上相信它，而是先看看。",
+        "cleaned_text": "有时候刷到短视频说某些症状可能是什么病，我会有点不确定，然后可能会去问一下 AI，想先知道大概方向。不是马上相信它，而是先看看。",
+        "source_paragraph": 4,
+        "timestamp": "00:18"
+      },
+      "confirmation_refs": []
+    },
+    {
+      "unit_id": "A0-U002",
+      "status": "locked",
+      "coding_eligible": true,
+      "interview_context": {
+        "speaker": "interviewer",
+        "raw_text": "如果 AI 给了建议，你会怎么判断能不能采纳？",
+        "draft_cleaned_text": "如果 AI 给了建议，你会怎么判断能不能采纳？",
+        "cleaned_text": "如果 AI 给了建议，你会怎么判断能不能采纳？",
+        "source_paragraph": 5,
+        "timestamp": "01:02"
+      },
+      "respondent_answer": {
+        "speaker": "respondent",
+        "raw_text": "我会看它说的跟我的情况像不像，也会看它有没有给来源。如果是多喝水、清淡饮食这种生活建议，我大部分会照着做；但如果涉及药或者说可能比较严重，我一般会再看医院公众号，或者问医生。",
+        "draft_cleaned_text": "我会看它说的跟我的情况像不像，也会看它有没有给来源。如果是多喝水、清淡饮食这种生活建议，我大部分会照着做；但如果涉及药，或者可能比较严重，我一般会再看医院公众号，或者问医生。",
+        "cleaned_text": "我会看它说的跟我的情况像不像，也会看它有没有给来源。如果是多喝水、清淡饮食这种生活建议，我大部分会照着做；但如果涉及药，或者可能比较严重，我一般会再看医院公众号，或者问医生。",
+        "source_paragraph": 6,
+        "timestamp": "01:11"
+      },
+      "confirmation_refs": []
+    },
+    {
+      "unit_id": "A0-U003",
+      "status": "locked",
+      "coding_eligible": true,
+      "interview_context": {
+        "speaker": "interviewer",
+        "raw_text": "你刚才说“问医生”，这是每次都会吗？",
+        "draft_cleaned_text": "你刚才说“问医生”，这是每次都会吗？",
+        "cleaned_text": "你刚才说“问医生”，这是每次都会吗？",
+        "source_paragraph": 7,
+        "timestamp": "02:03"
+      },
+      "respondent_answer": {
+        "speaker": "respondent",
+        "raw_text": "也不是每次。小问题我可能就自己查一下，AI 和别的地方说得差不多我就放心一点。真要用药的话，我还是觉得得谨慎，不能只听 AI 的。",
+        "draft_cleaned_text": "不是每次。小问题我可能就自己查一下，AI 和别的地方说得差不多我就放心一点。真要用药的话，我还是觉得得谨慎，不能只听 AI 的。",
+        "cleaned_text": "不是每次。小问题我可能就自己查一下，AI 和别的地方说得差不多我就放心一点。真要用药的话，我还是觉得得谨慎，不能只听 AI 的。",
+        "source_paragraph": 8,
+        "timestamp": "02:12"
+      },
+      "confirmation_refs": [
+        "U01"
+      ]
+    },
+    {
+      "unit_id": "A0-U004",
+      "status": "locked",
+      "coding_eligible": true,
+      "interview_context": {
+        "speaker": "interviewer",
+        "raw_text": "你最担心 AI 健康回答的什么问题？",
+        "draft_cleaned_text": "你最担心 AI 健康回答的什么问题？",
+        "cleaned_text": "你最担心 AI 健康回答的什么问题？",
+        "source_paragraph": 9,
+        "timestamp": "02:54"
+      },
+      "respondent_answer": {
+        "speaker": "respondent",
+        "raw_text": "主要是它看起来很专业，但不一定真的对。比如它说一堆专业名词，我会觉得好像靠谱，可是我知道 AI 会有幻觉，所以这种时候反而要多核实一下。",
+        "draft_cleaned_text": "主要是它看起来很专业，但不一定真的对。比如它说一堆专业名词，我会觉得好像靠谱，可是我知道 AI 会有幻觉，所以这种时候反而要多核实一下。",
+        "cleaned_text": "主要是它看起来很专业，但不一定真的对。比如它说一堆专业名词，我会觉得好像靠谱，可是我知道 AI 会有幻觉，所以这种时候反而要多核实一下。",
+        "source_paragraph": 10,
+        "timestamp": "03:02"
+      },
+      "confirmation_refs": []
+    },
+    {
+      "unit_id": "A0-U005",
+      "status": "locked",
+      "coding_eligible": true,
+      "interview_context": {
+        "speaker": "interviewer",
+        "raw_text": "你会把自己的隐私信息，比如检查报告或者病史，直接发给 AI 吗？",
+        "draft_cleaned_text": "你会把自己的隐私信息，比如检查报告或者病史，直接发给 AI 吗？",
+        "cleaned_text": "你会把自己的隐私信息，比如检查报告或者病史，直接发给 AI 吗？",
+        "source_paragraph": 11,
+        "timestamp": "03:45"
+      },
+      "respondent_answer": {
+        "speaker": "respondent",
+        "raw_text": "这个我会小心一点。像年龄、性别这种我可能会说，但具体身份证啊、医院号啊，还有检查单上能认出我的东西，我一般会遮掉。我也会把问题说得模糊一点，先看它能不能给一个方向。",
+        "draft_cleaned_text": "这个我会小心一点。像年龄、性别这种我可能会说，但具体身份证、医院号，还有检查单上能认出我的东西，我一般会遮掉。我也会把问题说得模糊一点，先看它能不能给一个方向。",
+        "cleaned_text": "这个我会小心一点。像年龄、性别这种我可能会说，但具体身份证、医院号，还有检查单上能认出我的东西，我一般会遮掉。我也会把问题说得模糊一点，先看它能不能给一个方向。",
+        "source_paragraph": 12,
+        "timestamp": "03:54"
+      },
+      "confirmation_refs": [
+        "U02"
+      ]
+    },
+    {
+      "unit_id": "A0-U006",
+      "status": "locked",
+      "coding_eligible": true,
+      "interview_context": {
+        "speaker": "interviewer",
+        "raw_text": "如果第一次回答没有解决你的问题，你通常会怎么继续问？",
+        "draft_cleaned_text": "如果第一次回答没有解决你的问题，你通常会怎么继续问？",
+        "cleaned_text": "如果第一次回答没有解决你的问题，你通常会怎么继续问？",
+        "source_paragraph": 13,
+        "timestamp": "04:42"
+      },
+      "respondent_answer": {
+        "speaker": "respondent",
+        "raw_text": "我会追问它，比如说这个症状持续三天算不算严重，或者问它哪些情况需要马上去医院。有时候它第一次回答很泛，我就会补充年龄、有没有发烧、吃过什么药，让它再具体一点。",
+        "draft_cleaned_text": "我会追问它，比如这个症状持续三天算不算严重，或者哪些情况需要马上去医院。有时候它第一次回答很泛，我就会补充年龄、有没有发烧、吃过什么药，让它再具体一点。",
+        "cleaned_text": "我会追问它，比如这个症状持续三天算不算严重，或者哪些情况需要马上去医院。有时候它第一次回答很泛，我就会补充年龄、有没有发烧、吃过什么药，让它再具体一点。",
+        "source_paragraph": 14,
+        "timestamp": "04:51"
+      },
+      "confirmation_refs": []
+    },
+    {
+      "unit_id": "A0-U007",
+      "status": "locked",
+      "coding_eligible": true,
+      "interview_context": {
+        "speaker": "interviewer",
+        "raw_text": "有没有哪一次 AI 的回答真的影响了你后面的健康行动？",
+        "draft_cleaned_text": "有没有哪一次 AI 的回答真的影响了你后面的健康行动？",
+        "cleaned_text": "有没有哪一次 AI 的回答真的影响了你后面的健康行动？",
+        "source_paragraph": 15,
+        "timestamp": "05:40"
+      },
+      "respondent_answer": {
+        "speaker": "respondent",
+        "raw_text": "有一次我胃不舒服，它说如果疼痛持续、还伴随发热或者黑便就不要拖。我当时没有黑便，但疼了两天，我就去挂了消化科。医生最后说问题不大，不过我觉得 AI 至少提醒我不要一直硬扛。",
+        "draft_cleaned_text": "有一次我胃不舒服，AI 提醒如果疼痛持续、还伴随发热或者黑便就不要拖。我当时没有黑便，但疼了两天，就去挂了消化科。医生最后说问题不大，不过我觉得 AI 至少提醒我不要一直硬扛。",
+        "cleaned_text": "有一次我胃不舒服，AI 提醒如果疼痛持续、还伴随发热或者黑便就不要拖。我当时没有黑便，但疼了两天，就去挂了消化科。医生最后说问题不大，不过我觉得 AI 至少提醒我不要一直硬扛。",
+        "source_paragraph": 16,
+        "timestamp": "05:48"
+      },
+      "confirmation_refs": []
+    },
+    {
+      "unit_id": "A0-U008",
+      "status": "locked",
+      "coding_eligible": true,
+      "interview_context": {
+        "speaker": "interviewer",
+        "raw_text": "那有没有 AI 说了但你最后没有采纳的情况？",
+        "draft_cleaned_text": "有没有 AI 说了但你最后没有采纳的情况？",
+        "cleaned_text": "有没有 AI 说了但你最后没有采纳的情况？",
+        "source_paragraph": 17,
+        "timestamp": "06:46"
+      },
+      "respondent_answer": {
+        "speaker": "respondent",
+        "raw_text": "有，它有一次建议我可以试试某类非处方药，但我不太确定自己能不能吃，而且说明书上写得也挺复杂。我最后没有买，还是先观察了一天，后面症状缓解了就算了。",
+        "draft_cleaned_text": "有一次 AI 建议我可以试试某类非处方药，但我不确定自己能不能吃，而且说明书写得也比较复杂。我最后没有买，还是先观察了一天，后面症状缓解了就算了。",
+        "cleaned_text": "有一次 AI 建议我可以试试某类非处方药，但我不确定自己能不能吃，而且说明书写得也比较复杂。我最后没有买，还是先观察了一天，后面症状缓解了就算了。",
+        "source_paragraph": 18,
+        "timestamp": "06:55"
+      },
+      "confirmation_refs": [
+        "U03"
+      ]
+    }
+  ],
+  "removed_segments": [
+    {
+      "source_paragraphs": [
+        1,
+        2
+      ],
+      "reason": "开场、录音确认和设备确认，不进入分析。"
+    },
+    {
+      "source_paragraphs": [
+        19,
+        20
+      ],
+      "reason": "结束感谢和普通附和，不进入分析。"
+    }
+  ],
+  "normalization_log": [
+    {
+      "scope": "全部保留问答单元",
+      "operation": "删除不承载语义的“嗯、就是、嘛”等口头填充，合并无意义重复，保留可能、不一定、但等情态和边界词。"
+    },
+    {
+      "unit_id": "A0-U003",
+      "operation": "研究者确认“问医生”追问应作为该回答的 interview_context 保留。"
+    },
+    {
+      "unit_id": "A0-U005",
+      "operation": "研究者确认隐私信息例子保留为受访者的披露边界，而不是无关个人信息。"
+    },
+    {
+      "unit_id": "A0-U008",
+      "operation": "研究者确认非处方药表述不具体化药名，仅保留“某类非处方药”。"
+    }
+  ],
+  "uncertain_segments": [
+    {
+      "item_id": "U01",
+      "unit_id": "A0-U003",
+      "issue": "问答边界确认：P07 的追问是否应与 P08 合并为同一问答单元。",
+      "status": "resolved"
+    },
+    {
+      "item_id": "U02",
+      "unit_id": "A0-U005",
+      "issue": "隐私相关回答中是否应删除身份证、医院号等例子。",
+      "status": "resolved"
+    },
+    {
+      "item_id": "U03",
+      "unit_id": "A0-U008",
+      "issue": "非处方药建议是否可能被误读为具体用药建议。",
+      "status": "resolved"
+    }
+  ],
+  "confirmation_items": [
+    {
+      "item_id": "U01",
+      "source": "A0｜P07-P08｜02:03-02:12",
+      "original": "访谈者：你刚才说“问医生”，这是每次都会吗？ / 受访者：也不是每次……不能只听 AI 的。",
+      "uncertain": "问答边界",
+      "ai_reasoning": "P08 的“不是每次”直接回应 P07 的追问，若删除 P07 会导致回答指代不完整。",
+      "proposed": "将 P07 作为 A0-U003 的 interview_context，P08 作为 respondent_answer。",
+      "selected": "A",
+      "final": "采用拟处理版本。",
+      "status": "researcher_confirmed"
+    },
+    {
+      "item_id": "U02",
+      "source": "A0｜P11-P12｜03:45-03:54",
+      "original": "受访者：像年龄、性别这种我可能会说，但具体身份证啊、医院号啊，还有检查单上能认出我的东西，我一般会遮掉。",
+      "uncertain": "隐私例子是否保留",
+      "ai_reasoning": "这些例子不是无关身份信息，而是在说明 AI 使用中的隐私披露边界；应保留类型，不补充任何真实身份细节。",
+      "proposed": "保留“身份证、医院号、检查单上能认出我的东西”，并清理口语词。",
+      "selected": "A",
+      "final": "保留隐私类型例子，采用轻清理文本。",
+      "status": "researcher_confirmed"
+    },
+    {
+      "item_id": "U03",
+      "source": "A0｜P17-P18｜06:46-06:55",
+      "original": "它有一次建议我可以试试某类非处方药，但我不太确定自己能不能吃，而且说明书上写得也挺复杂。",
+      "uncertain": "药品建议表述",
+      "ai_reasoning": "原文没有具体药名，且重点是受访者拒绝采纳和谨慎处理；不应扩展成具体用药建议。",
+      "proposed": "保留“某类非处方药”的泛化表达，不添加药品名称。",
+      "selected": "A",
+      "final": "采用泛化表述。",
+      "status": "researcher_confirmed"
+    }
+  ],
+  "confirmation_status": "researcher_confirmed",
+  "confirmation_note": "固定案例中所有清理疑点已模拟研究者确认；qa_units 均已 locked。"
+}

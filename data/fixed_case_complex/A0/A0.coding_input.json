@@ -1,0 +1,65 @@
+{
+  "schema_version": "2.1-demo",
+  "source_id": "A0",
+  "cleaned_source": "demo_pipeline/data/fixed_case_complex/A0/A0.cleaning.json",
+  "generated_at": "2026-08-27T00:00:00+08:00",
+  "input_policy": "正式编码输入只包含已锁定且可编码的问答单元；编码时读取 interview_context + respondent_answer；evidence_text 由编码阶段动态生成。",
+  "records": [
+    {
+      "unit_id": "A0-U001",
+      "source_id": "A0",
+      "interview_context": "你一般会在什么情况下用 AI 查询健康相关信息？",
+      "respondent_answer": "有时候刷到短视频说某些症状可能是什么病，我会有点不确定，然后可能会去问一下 AI，想先知道大概方向。不是马上相信它，而是先看看。",
+      "status": "locked"
+    },
+    {
+      "unit_id": "A0-U002",
+      "source_id": "A0",
+      "interview_context": "如果 AI 给了建议，你会怎么判断能不能采纳？",
+      "respondent_answer": "我会看它说的跟我的情况像不像，也会看它有没有给来源。如果是多喝水、清淡饮食这种生活建议，我大部分会照着做；但如果涉及药，或者可能比较严重，我一般会再看医院公众号，或者问医生。",
+      "status": "locked"
+    },
+    {
+      "unit_id": "A0-U003",
+      "source_id": "A0",
+      "interview_context": "你刚才说“问医生”，这是每次都会吗？",
+      "respondent_answer": "不是每次。小问题我可能就自己查一下，AI 和别的地方说得差不多我就放心一点。真要用药的话，我还是觉得得谨慎，不能只听 AI 的。",
+      "status": "locked"
+    },
+    {
+      "unit_id": "A0-U004",
+      "source_id": "A0",
+      "interview_context": "你最担心 AI 健康回答的什么问题？",
+      "respondent_answer": "主要是它看起来很专业，但不一定真的对。比如它说一堆专业名词，我会觉得好像靠谱，可是我知道 AI 会有幻觉，所以这种时候反而要多核实一下。",
+      "status": "locked"
+    },
+    {
+      "unit_id": "A0-U005",
+      "source_id": "A0",
+      "interview_context": "你会把自己的隐私信息，比如检查报告或者病史，直接发给 AI 吗？",
+      "respondent_answer": "这个我会小心一点。像年龄、性别这种我可能会说，但具体身份证、医院号，还有检查单上能认出我的东西，我一般会遮掉。我也会把问题说得模糊一点，先看它能不能给一个方向。",
+      "status": "locked"
+    },
+    {
+      "unit_id": "A0-U006",
+      "source_id": "A0",
+      "interview_context": "如果第一次回答没有解决你的问题，你通常会怎么继续问？",
+      "respondent_answer": "我会追问它，比如这个症状持续三天算不算严重，或者哪些情况需要马上去医院。有时候它第一次回答很泛，我就会补充年龄、有没有发烧、吃过什么药，让它再具体一点。",
+      "status": "locked"
+    },
+    {
+      "unit_id": "A0-U007",
+      "source_id": "A0",
+      "interview_context": "有没有哪一次 AI 的回答真的影响了你后面的健康行动？",
+      "respondent_answer": "有一次我胃不舒服，AI 提醒如果疼痛持续、还伴随发热或者黑便就不要拖。我当时没有黑便，但疼了两天，就去挂了消化科。医生最后说问题不大，不过我觉得 AI 至少提醒我不要一直硬扛。",
+      "status": "locked"
+    },
+    {
+      "unit_id": "A0-U008",
+      "source_id": "A0",
+      "interview_context": "有没有 AI 说了但你最后没有采纳的情况？",
+      "respondent_answer": "有一次 AI 建议我可以试试某类非处方药，但我不确定自己能不能吃，而且说明书写得也比较复杂。我最后没有买，还是先观察了一天，后面症状缓解了就算了。",
+      "status": "locked"
+    }
+  ]
+}

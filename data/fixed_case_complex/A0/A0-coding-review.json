@@ -1,0 +1,64 @@
+{
+  "schema_version": "2.1-demo",
+  "source_id": "A0",
+  "working_coding": "demo_pipeline/data/fixed_case_complex/A0/A0-working-coding.tsv",
+  "summary": {
+    "candidate_rows": 25,
+    "auto_ok": 20,
+    "needs_review_initial": 4,
+    "needs_recode_initial": 1,
+    "researcher_accepted": 20,
+    "researcher_modified": 3,
+    "researcher_rejected": 1,
+    "returned_for_recode": 1,
+    "final_export_rows": 23
+  },
+  "decisions": [
+    {
+      "row_id": "A0-R005",
+      "evidence_id": "A0-U002-E02",
+      "unit_id": "A0-U002",
+      "initial_status": "needs_review",
+      "decision": "修改",
+      "modified_category": "B3 信息接受与拒绝",
+      "modified_concept": "C10 条件性接受低风险生活建议",
+      "reason": "限定为生活建议，不外推到用药。"
+    },
+    {
+      "row_id": "A0-R015",
+      "evidence_id": "A0-U005-E02",
+      "unit_id": "A0-U005",
+      "initial_status": "needs_recode",
+      "decision": "退回",
+      "reason": "回到 unit 重新确认是否需要单独 evidence。"
+    },
+    {
+      "row_id": "A0-R018",
+      "evidence_id": "A0-U006-E02",
+      "unit_id": "A0-U006",
+      "initial_status": "needs_review",
+      "decision": "修改",
+      "modified_category": "B6 情境与边界条件",
+      "modified_concept": "C28 主动追问细化健康信息",
+      "reason": "保留主动追问为主，隐私只作背景。"
+    },
+    {
+      "row_id": "A0-R021",
+      "evidence_id": "A0-U007-E03",
+      "unit_id": "A0-U007",
+      "initial_status": "needs_review",
+      "decision": "修改",
+      "modified_category": "B1 工具接触与使用",
+      "modified_concept": "C33 AI作为专业辅助解读健康报告",
+      "reason": "改为辅助提醒定位，不写成疗效验证。"
+    },
+    {
+      "row_id": "A0-R023",
+      "evidence_id": "A0-U008-E01",
+      "unit_id": "A0-U008",
+      "initial_status": "needs_review",
+      "decision": "拒绝",
+      "reason": "该候选不进入正式表。"
+    }
+  ]
+}

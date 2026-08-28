@@ -1,0 +1,619 @@
+{
+  "schema_version": "2.1-demo",
+  "source_id": "A0",
+  "final_coding": "demo_pipeline/data/fixed_case_complex/A0/A0-coding.tsv",
+  "summary": {
+    "final_rows": 23,
+    "verified_source_links": 23,
+    "speaker_boundary_pass": 23,
+    "evidence_in_respondent_answer": 23,
+    "auto_pass": 20,
+    "needs_researcher_review": 2,
+    "pass_after_researcher_modification": 1
+  },
+  "records": [
+    {
+      "row_id": "A0-F001",
+      "line_number": 2,
+      "source_working_row": "A0-R001",
+      "unit_id": "A0-U001",
+      "evidence_id": "A0-U001-E01",
+      "row": {
+        "category": "B1 工具接触与使用",
+        "concept": "C1 因健康信息不确定而转向AI查询",
+        "text_id": "A0",
+        "quote": "有时候刷到短视频说某些症状可能是什么病，我会有点不确定，然后可能会去问一下 AI，想先知道大概方向。"
+      },
+      "source_link": {
+        "record_id": "A0-U001",
+        "evidence_id": "A0-U001-E01",
+        "timestamp": "00:18",
+        "quote_linkage": "verified"
+      },
+      "checks": {
+        "quote_in_respondent_answer": "pass",
+        "speaker_boundary": "pass",
+        "interview_context_used": "yes",
+        "label_implication": "pass"
+      },
+      "review_reasons": []
+    },
+    {
+      "row_id": "A0-F002",
+      "line_number": 3,
+      "source_working_row": "A0-R002",
+      "unit_id": "A0-U001",
+      "evidence_id": "A0-U001-E01",
+      "row": {
+        "category": "B1 工具接触与使用",
+        "concept": "C3 将AI查询限于症状表现",
+        "text_id": "A0",
+        "quote": "有时候刷到短视频说某些症状可能是什么病，我会有点不确定，然后可能会去问一下 AI，想先知道大概方向。"
+      },
+      "source_link": {
+        "record_id": "A0-U001",
+        "evidence_id": "A0-U001-E01",
+        "timestamp": "00:18",
+        "quote_linkage": "verified"
+      },
+      "checks": {
+        "quote_in_respondent_answer": "pass",
+        "speaker_boundary": "pass",
+        "interview_context_used": "yes",
+        "label_implication": "pass"
+      },
+      "review_reasons": []
+    },
+    {
+      "row_id": "A0-F003",
+      "line_number": 4,
+      "source_working_row": "A0-R003",
+      "unit_id": "A0-U001",
+      "evidence_id": "A0-U001-E02",
+      "row": {
+        "category": "B3 信息接受与拒绝",
+        "concept": "C2 暂缓相信AI健康信息",
+        "text_id": "A0",
+        "quote": "不是马上相信它，而是先看看。"
+      },
+      "source_link": {
+        "record_id": "A0-U001",
+        "evidence_id": "A0-U001-E02",
+        "timestamp": "00:18",
+        "quote_linkage": "verified"
+      },
+      "checks": {
+        "quote_in_respondent_answer": "pass",
+        "speaker_boundary": "pass",
+        "interview_context_used": "yes",
+        "label_implication": "pass"
+      },
+      "review_reasons": []
+    },
+    {
+      "row_id": "A0-F004",
+      "line_number": 5,
+      "source_working_row": "A0-R004",
+      "unit_id": "A0-U002",
+      "evidence_id": "A0-U002-E01",
+      "row": {
+        "category": "B2 信息评价与核验",
+        "concept": "C5 依据症状贴合与来源证实判断可信",
+        "text_id": "A0",
+        "quote": "我会看它说的跟我的情况像不像，也会看它有没有给来源。"
+      },
+      "source_link": {
+        "record_id": "A0-U002",
+        "evidence_id": "A0-U002-E01",
+        "timestamp": "01:11",
+        "quote_linkage": "verified"
+      },
+      "checks": {
+        "quote_in_respondent_answer": "pass",
+        "speaker_boundary": "pass",
+        "interview_context_used": "yes",
+        "label_implication": "pass"
+      },
+      "review_reasons": []
+    },
+    {
+      "row_id": "A0-F005",
+      "line_number": 6,
+      "source_working_row": "A0-R005",
+      "unit_id": "A0-U002",
+      "evidence_id": "A0-U002-E02",
+      "row": {
+        "category": "B3 信息接受与拒绝",
+        "concept": "C10 条件性接受低风险生活建议",
+        "text_id": "A0",
+        "quote": "如果是多喝水、清淡饮食这种生活建议，我大部分会照着做"
+      },
+      "source_link": {
+        "record_id": "A0-U002",
+        "evidence_id": "A0-U002-E02",
+        "timestamp": "01:11",
+        "quote_linkage": "verified"
+      },
+      "checks": {
+        "quote_in_respondent_answer": "pass",
+        "speaker_boundary": "pass",
+        "interview_context_used": "yes",
+        "label_implication": "pending_researcher_confirmation"
+      },
+      "review_reasons": [
+        "标签边界仍建议研究者在 demo 中确认"
+      ]
+    },
+    {
+      "row_id": "A0-F006",
+      "line_number": 7,
+      "source_working_row": "A0-R006",
+      "unit_id": "A0-U002",
+      "evidence_id": "A0-U002-E03",
+      "row": {
+        "category": "B2 信息评价与核验",
+        "concept": "C4 对AI结果进行来源核验",
+        "text_id": "A0",
+        "quote": "但如果涉及药，或者可能比较严重，我一般会再看医院公众号，或者问医生。"
+      },
+      "source_link": {
+        "record_id": "A0-U002",
+        "evidence_id": "A0-U002-E03",
+        "timestamp": "01:11",
+        "quote_linkage": "verified"
+      },
+      "checks": {
+        "quote_in_respondent_answer": "pass",
+        "speaker_boundary": "pass",
+        "interview_context_used": "yes",
+        "label_implication": "pass"
+      },
+      "review_reasons": []
+    },
+    {
+      "row_id": "A0-F007",
+      "line_number": 8,
+      "source_working_row": "A0-R007",
+      "unit_id": "A0-U002",
+      "evidence_id": "A0-U002-E03",
+      "row": {
+        "category": "B2 信息评价与核验",
+        "concept": "C17 按风险高低决定核验强度",
+        "text_id": "A0",
+        "quote": "但如果涉及药，或者可能比较严重，我一般会再看医院公众号，或者问医生。"
+      },
+      "source_link": {
+        "record_id": "A0-U002",
+        "evidence_id": "A0-U002-E03",
+        "timestamp": "01:11",
+        "quote_linkage": "verified"
+      },
+      "checks": {
+        "quote_in_respondent_answer": "pass",
+        "speaker_boundary": "pass",
+        "interview_context_used": "yes",
+        "label_implication": "pass"
+      },
+      "review_reasons": []
+    },
+    {
+      "row_id": "A0-F008",
+      "line_number": 9,
+      "source_working_row": "A0-R008",
+      "unit_id": "A0-U003",
+      "evidence_id": "A0-U003-E01",
+      "row": {
+        "category": "B2 信息评价与核验",
+        "concept": "C18 依据跨渠道一致性决定采纳",
+        "text_id": "A0",
+        "quote": "小问题我可能就自己查一下，AI 和别的地方说得差不多我就放心一点。"
+      },
+      "source_link": {
+        "record_id": "A0-U003",
+        "evidence_id": "A0-U003-E01",
+        "timestamp": "02:12",
+        "quote_linkage": "verified"
+      },
+      "checks": {
+        "quote_in_respondent_answer": "pass",
+        "speaker_boundary": "pass",
+        "interview_context_used": "yes",
+        "label_implication": "pass"
+      },
+      "review_reasons": []
+    },
+    {
+      "row_id": "A0-F009",
+      "line_number": 10,
+      "source_working_row": "A0-R009",
+      "unit_id": "A0-U003",
+      "evidence_id": "A0-U003-E02",
+      "row": {
+        "category": "B6 情境与边界条件",
+        "concept": "C16 严重或明确问题绕过AI就医",
+        "text_id": "A0",
+        "quote": "真要用药的话，我还是觉得得谨慎，不能只听 AI 的。"
+      },
+      "source_link": {
+        "record_id": "A0-U003",
+        "evidence_id": "A0-U003-E02",
+        "timestamp": "02:12",
+        "quote_linkage": "verified"
+      },
+      "checks": {
+        "quote_in_respondent_answer": "pass",
+        "speaker_boundary": "pass",
+        "interview_context_used": "yes",
+        "label_implication": "pass"
+      },
+      "review_reasons": []
+    },
+    {
+      "row_id": "A0-F010",
+      "line_number": 11,
+      "source_working_row": "A0-R010",
+      "unit_id": "A0-U004",
+      "evidence_id": "A0-U004-E01",
+      "row": {
+        "category": "B2 信息评价与核验",
+        "concept": "C6 依据专业措辞判断表面可信",
+        "text_id": "A0",
+        "quote": "主要是它看起来很专业，但不一定真的对。比如它说一堆专业名词，我会觉得好像靠谱"
+      },
+      "source_link": {
+        "record_id": "A0-U004",
+        "evidence_id": "A0-U004-E01",
+        "timestamp": "03:02",
+        "quote_linkage": "verified"
+      },
+      "checks": {
+        "quote_in_respondent_answer": "pass",
+        "speaker_boundary": "pass",
+        "interview_context_used": "yes",
+        "label_implication": "pass"
+      },
+      "review_reasons": []
+    },
+    {
+      "row_id": "A0-F011",
+      "line_number": 12,
+      "source_working_row": "A0-R011",
+      "unit_id": "A0-U004",
+      "evidence_id": "A0-U004-E02",
+      "row": {
+        "category": "B2 信息评价与核验",
+        "concept": "C8 担忧AI可靠性",
+        "text_id": "A0",
+        "quote": "可是我知道 AI 会有幻觉，所以这种时候反而要多核实一下。"
+      },
+      "source_link": {
+        "record_id": "A0-U004",
+        "evidence_id": "A0-U004-E02",
+        "timestamp": "03:02",
+        "quote_linkage": "verified"
+      },
+      "checks": {
+        "quote_in_respondent_answer": "pass",
+        "speaker_boundary": "pass",
+        "interview_context_used": "yes",
+        "label_implication": "pass"
+      },
+      "review_reasons": []
+    },
+    {
+      "row_id": "A0-F012",
+      "line_number": 13,
+      "source_working_row": "A0-R012",
+      "unit_id": "A0-U004",
+      "evidence_id": "A0-U004-E02",
+      "row": {
+        "category": "B2 信息评价与核验",
+        "concept": "C4 对AI结果进行来源核验",
+        "text_id": "A0",
+        "quote": "可是我知道 AI 会有幻觉，所以这种时候反而要多核实一下。"
+      },
+      "source_link": {
+        "record_id": "A0-U004",
+        "evidence_id": "A0-U004-E02",
+        "timestamp": "03:02",
+        "quote_linkage": "verified"
+      },
+      "checks": {
+        "quote_in_respondent_answer": "pass",
+        "speaker_boundary": "pass",
+        "interview_context_used": "yes",
+        "label_implication": "pass"
+      },
+      "review_reasons": []
+    },
+    {
+      "row_id": "A0-F013",
+      "line_number": 14,
+      "source_working_row": "A0-R013",
+      "unit_id": "A0-U005",
+      "evidence_id": "A0-U005-E01",
+      "row": {
+        "category": "B6 情境与边界条件",
+        "concept": "C20 隐私披露策略",
+        "text_id": "A0",
+        "quote": "像年龄、性别这种我可能会说，但具体身份证、医院号，还有检查单上能认出我的东西，我一般会遮掉。"
+      },
+      "source_link": {
+        "record_id": "A0-U005",
+        "evidence_id": "A0-U005-E01",
+        "timestamp": "03:54",
+        "quote_linkage": "verified"
+      },
+      "checks": {
+        "quote_in_respondent_answer": "pass",
+        "speaker_boundary": "pass",
+        "interview_context_used": "yes",
+        "label_implication": "pass"
+      },
+      "review_reasons": []
+    },
+    {
+      "row_id": "A0-F014",
+      "line_number": 15,
+      "source_working_row": "A0-R014",
+      "unit_id": "A0-U005",
+      "evidence_id": "A0-U005-E02",
+      "row": {
+        "category": "B6 情境与边界条件",
+        "concept": "C20 隐私披露策略",
+        "text_id": "A0",
+        "quote": "我也会把问题说得模糊一点，先看它能不能给一个方向。"
+      },
+      "source_link": {
+        "record_id": "A0-U005",
+        "evidence_id": "A0-U005-E02",
+        "timestamp": "03:54",
+        "quote_linkage": "verified"
+      },
+      "checks": {
+        "quote_in_respondent_answer": "pass",
+        "speaker_boundary": "pass",
+        "interview_context_used": "yes",
+        "label_implication": "pass"
+      },
+      "review_reasons": []
+    },
+    {
+      "row_id": "A0-F015",
+      "line_number": 16,
+      "source_working_row": "A0-R016",
+      "unit_id": "A0-U006",
+      "evidence_id": "A0-U006-E01",
+      "row": {
+        "category": "B6 情境与边界条件",
+        "concept": "C28 主动追问细化健康信息",
+        "text_id": "A0",
+        "quote": "我会追问它，比如这个症状持续三天算不算严重，或者哪些情况需要马上去医院。"
+      },
+      "source_link": {
+        "record_id": "A0-U006",
+        "evidence_id": "A0-U006-E01",
+        "timestamp": "04:51",
+        "quote_linkage": "verified"
+      },
+      "checks": {
+        "quote_in_respondent_answer": "pass",
+        "speaker_boundary": "pass",
+        "interview_context_used": "yes",
+        "label_implication": "pass"
+      },
+      "review_reasons": []
+    },
+    {
+      "row_id": "A0-F016",
+      "line_number": 17,
+      "source_working_row": "A0-R017",
+      "unit_id": "A0-U006",
+      "evidence_id": "A0-U006-E01",
+      "row": {
+        "category": "B4 健康行动意向",
+        "concept": "C12 用药决策前咨询医生",
+        "text_id": "A0",
+        "quote": "我会追问它，比如这个症状持续三天算不算严重，或者哪些情况需要马上去医院。"
+      },
+      "source_link": {
+        "record_id": "A0-U006",
+        "evidence_id": "A0-U006-E01",
+        "timestamp": "04:51",
+        "quote_linkage": "verified"
+      },
+      "checks": {
+        "quote_in_respondent_answer": "pass",
+        "speaker_boundary": "pass",
+        "interview_context_used": "yes",
+        "label_implication": "pass"
+      },
+      "review_reasons": []
+    },
+    {
+      "row_id": "A0-F017",
+      "line_number": 18,
+      "source_working_row": "A0-R018",
+      "unit_id": "A0-U006",
+      "evidence_id": "A0-U006-E02",
+      "row": {
+        "category": "B6 情境与边界条件",
+        "concept": "C28 主动追问细化健康信息",
+        "text_id": "A0",
+        "quote": "有时候它第一次回答很泛，我就会补充年龄、有没有发烧、吃过什么药，让它再具体一点。"
+      },
+      "source_link": {
+        "record_id": "A0-U006",
+        "evidence_id": "A0-U006-E02",
+        "timestamp": "04:51",
+        "quote_linkage": "verified"
+      },
+      "checks": {
+        "quote_in_respondent_answer": "pass",
+        "speaker_boundary": "pass",
+        "interview_context_used": "yes",
+        "label_implication": "pass_after_researcher_modification"
+      },
+      "review_reasons": []
+    },
+    {
+      "row_id": "A0-F018",
+      "line_number": 19,
+      "source_working_row": "A0-R019",
+      "unit_id": "A0-U007",
+      "evidence_id": "A0-U007-E01",
+      "row": {
+        "category": "B4 健康行动意向",
+        "concept": "C12 用药决策前咨询医生",
+        "text_id": "A0",
+        "quote": "AI 提醒如果疼痛持续、还伴随发热或者黑便就不要拖。"
+      },
+      "source_link": {
+        "record_id": "A0-U007",
+        "evidence_id": "A0-U007-E01",
+        "timestamp": "05:48",
+        "quote_linkage": "verified"
+      },
+      "checks": {
+        "quote_in_respondent_answer": "pass",
+        "speaker_boundary": "pass",
+        "interview_context_used": "yes",
+        "label_implication": "pass"
+      },
+      "review_reasons": []
+    },
+    {
+      "row_id": "A0-F019",
+      "line_number": 20,
+      "source_working_row": "A0-R020",
+      "unit_id": "A0-U007",
+      "evidence_id": "A0-U007-E02",
+      "row": {
+        "category": "B5 已完成健康行动",
+        "concept": "C13 症状相符后转向医院就诊",
+        "text_id": "A0",
+        "quote": "我当时没有黑便，但疼了两天，就去挂了消化科。"
+      },
+      "source_link": {
+        "record_id": "A0-U007",
+        "evidence_id": "A0-U007-E02",
+        "timestamp": "05:48",
+        "quote_linkage": "verified"
+      },
+      "checks": {
+        "quote_in_respondent_answer": "pass",
+        "speaker_boundary": "pass",
+        "interview_context_used": "yes",
+        "label_implication": "pass"
+      },
+      "review_reasons": []
+    },
+    {
+      "row_id": "A0-F020",
+      "line_number": 21,
+      "source_working_row": "A0-R021",
+      "unit_id": "A0-U007",
+      "evidence_id": "A0-U007-E03",
+      "row": {
+        "category": "B1 工具接触与使用",
+        "concept": "C33 AI作为专业辅助解读健康报告",
+        "text_id": "A0",
+        "quote": "医生最后说问题不大，不过我觉得 AI 至少提醒我不要一直硬扛。"
+      },
+      "source_link": {
+        "record_id": "A0-U007",
+        "evidence_id": "A0-U007-E03",
+        "timestamp": "05:48",
+        "quote_linkage": "verified"
+      },
+      "checks": {
+        "quote_in_respondent_answer": "pass",
+        "speaker_boundary": "pass",
+        "interview_context_used": "yes",
+        "label_implication": "pending_researcher_confirmation"
+      },
+      "review_reasons": [
+        "标签边界仍建议研究者在 demo 中确认"
+      ]
+    },
+    {
+      "row_id": "A0-F021",
+      "line_number": 22,
+      "source_working_row": "A0-R022",
+      "unit_id": "A0-U008",
+      "evidence_id": "A0-U008-E01",
+      "row": {
+        "category": "B2 信息评价与核验",
+        "concept": "C9 识别AI不主动提供用药建议",
+        "text_id": "A0",
+        "quote": "有一次 AI 建议我可以试试某类非处方药，但我不确定自己能不能吃，而且说明书写得也比较复杂。"
+      },
+      "source_link": {
+        "record_id": "A0-U008",
+        "evidence_id": "A0-U008-E01",
+        "timestamp": "06:55",
+        "quote_linkage": "verified"
+      },
+      "checks": {
+        "quote_in_respondent_answer": "pass",
+        "speaker_boundary": "pass",
+        "interview_context_used": "yes",
+        "label_implication": "pass"
+      },
+      "review_reasons": []
+    },
+    {
+      "row_id": "A0-F022",
+      "line_number": 23,
+      "source_working_row": "A0-R024",
+      "unit_id": "A0-U008",
+      "evidence_id": "A0-U008-E02",
+      "row": {
+        "category": "B3 信息接受与拒绝",
+        "concept": "C19 拒绝陌生或严重症状的AI信息",
+        "text_id": "A0",
+        "quote": "我最后没有买，还是先观察了一天，后面症状缓解了就算了。"
+      },
+      "source_link": {
+        "record_id": "A0-U008",
+        "evidence_id": "A0-U008-E02",
+        "timestamp": "06:55",
+        "quote_linkage": "verified"
+      },
+      "checks": {
+        "quote_in_respondent_answer": "pass",
+        "speaker_boundary": "pass",
+        "interview_context_used": "yes",
+        "label_implication": "pass"
+      },
+      "review_reasons": []
+    },
+    {
+      "row_id": "A0-F023",
+      "line_number": 24,
+      "source_working_row": "A0-R025",
+      "unit_id": "A0-U008",
+      "evidence_id": "A0-U008-E02",
+      "row": {
+        "category": "B3 信息接受与拒绝",
+        "concept": "C11 按需求与执行成本权衡采纳",
+        "text_id": "A0",
+        "quote": "我最后没有买，还是先观察了一天，后面症状缓解了就算了。"
+      },
+      "source_link": {
+        "record_id": "A0-U008",
+        "evidence_id": "A0-U008-E02",
+        "timestamp": "06:55",
+        "quote_linkage": "verified"
+      },
+      "checks": {
+        "quote_in_respondent_answer": "pass",
+        "speaker_boundary": "pass",
+        "interview_context_used": "yes",
+        "label_implication": "pass"
+      },
+      "review_reasons": []
+    }
+  ]
+}
+
